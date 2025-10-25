@@ -1,0 +1,29 @@
+leaders:
+  - name: Danyal Ejaz
+    email: danyal.ejaz@owasp.org
+    github: danyalejaz
+  - name: Muhammad Saad Khan
+    email: muhammadsaad.khan@owasp.org
+    github: moshaad7
+  - name: Muhammad Subtain
+    email: muhammad.subtain@owasp.org
+  - name: Salman Kazim
+    email: salman.kazim@owasp.org
+location:
+  country: Pakistan
+  country_code: PK
+  region: Khyber Pakhtunkhwa
+  city: Swabi
+  latitude: 34.2215152
+  longitude: 72.1025761
+meetup_group: owasp-swabi-chapter
+name: OWASP Swabi
+repositories:
+  - name: www-chapter-swabi
+    url: https://github.com/OWASP/www-chapter-swabi
+    description: OWASP Foundation Web Repository
+tags:
+  - Swabi
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-swabi
